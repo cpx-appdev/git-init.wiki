@@ -1,3 +1,3 @@
-[[Daily Business]]
-[[Pro Know-How]]
-[[Git Internals]]
+[[Daily Business]]  
+[[Pro Know-How]]  
+[[Git Internals]]  
