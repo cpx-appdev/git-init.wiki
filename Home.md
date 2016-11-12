@@ -1,1 +1,3 @@
-Welcome to the git-init wiki!
+[[Daily Business]]  
+[[Pro Know-How]]  
+[[Git Internals]]  
