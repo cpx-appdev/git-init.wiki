@@ -1,17 +1,23 @@
 https://git-scm.com/book/en/v2/Git-Internals-Git-Objects
 
-Für Datei Hash erzeugen:
+### SHA-1 Hash für Datei erzeugen (der Hash repräsentiert nur den **Inhalt** der Datei):
 `git hash-object -w test.txt`
 
-Inhalt des Objects
-git cat-file -p *complete hash*
-git cat-file -t *complete hash*
+### **Inhalt** des Git-Objekts, das per kompletten SHA-1 Hash angegeben wird, anzeigen:
+`git cat-file -p *complete hash*`
 
-git update-index --add --cacheinfo 100644 *complete blob-hash* test.txt
-git write-tree
+### **Typ** des Git-Objekts, das per kompletten SHA-1 Hash angegeben wird, anzeigen:
+`git cat-file -t *complete hash*`
 
-echo 'first commit' | git commit-tree *tree-hash*
+### Blob Objekt, das per kompletten SHA-1 Hash angegeben wird, in die Staging Area schieben und anschließend ein Tree-Objekt erzeugen (Dabei werden zusätzlich zum Dateiinhalt auch noch Zugriffsberechtigung und Dateiname gespeichert:
+`git update-index --add --cacheinfo 100644 *complete blob-hash* test.txt`
+`git write-tree`
 
-git update-ref refs/heads/master *complete commit-hash*
+### Aus dem vormals erzeugtem Tree-Objekt ein COmmit-Objekt erzeugen:
+`echo 'first commit' | git commit-tree *tree-hash*`
 
-git symbolic-ref HEAD refs/heads/master
+### Master auf den neuen Commit zeigen lassen:
+`git update-ref refs/heads/master *complete commit-hash*`
+
+### HEAD auf den master Pointer zeigrn lassen:
+`git symbolic-ref HEAD refs/heads/master`
