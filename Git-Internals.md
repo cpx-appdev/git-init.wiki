@@ -26,5 +26,6 @@
 #### HEAD auf den master Pointer zeigrn lassen
 `git symbolic-ref HEAD refs/heads/master`
 
+---
 
 > Siehe https://git-scm.com/book/en/v2/Git-Internals-Git-Objects
