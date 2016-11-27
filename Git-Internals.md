@@ -1,7 +1,9 @@
 https://git-scm.com/book/en/v2/Git-Internals-Git-Objects
 
-git hash-object -w test.txt
+Für Datei Hash erzeugen:
+`git hash-object -w test.txt`
 
+Inhalt des Objects
 git cat-file -p *complete hash*
 git cat-file -t *complete hash*
 
